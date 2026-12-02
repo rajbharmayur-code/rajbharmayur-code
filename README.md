@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Mayur Rajbhar 👋
 
-<!--
-**rajbharmayur-code/rajbharmayur-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BSc Computer Science Student | Python Developer | Web Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science student passionate about building web applications, learning new technologies, and solving real-world problems through programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 Pursuing BSc Computer Science
+- 💻 Interested in Python and Web Development
+- 🔭 Working on **APIWatch – API Health Monitoring Platform**
+- 🌱 Learning backend development and database management
+- 🎯 Aspiring Software Developer
+
+### 🛠️ Technical Skills
+- **Languages:** Python, JavaScript, HTML, CSS
+- **Backend:** Flask
+- **Database:** MySQL
+- **Tools:** Git, GitHub, MySQL Workbench
+- **Technologies:** REST APIs, API Monitoring
+
+### 🚀 Featured Project
+
+**APIWatch – Automated API Health Monitoring Platform**
+
+A web-based platform designed to monitor API health, track performance, detect failures, and generate alerts.
+
+- Python and Flask backend
+- MySQL database
+- HTML, CSS and JavaScript frontend
+- API health checks and monitoring
+- Performance tracking and failure alerts
+
+🔗 [View APIWatch Project](https://github.com/rajbharmayur-code/APIWatch)
+
+### 📫 Connect With Me
+- **Email:** rajbharmayur802@gmail.com
+- **GitHub:** [rajbharmayur-code](https://github.com/rajbharmayur-code)
+
+---
+⭐ Thanks for visiting my profile!
